@@ -1,0 +1,20 @@
+{
+  "name": "libre-translate-ts",
+  "version": "1.0.0",
+  "description": "- Project Author(s) [authors] - Creation Date [created-on] - Purpose of Project [purpose] - Primary Coding Language [lang] - Github Repository URL [repo-url]",
+  "homepage": "https://github.com/aVOIDSTARch/libre-translate-ts#readme",
+  "bugs": {
+    "url": "https://github.com/aVOIDSTARch/libre-translate-ts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aVOIDSTARch/libre-translate-ts.git"
+  },
+  "license": "MIT",
+  "author": "Louis Casinelli Jr <director@fail.academy>",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "test"
+  }
+}
